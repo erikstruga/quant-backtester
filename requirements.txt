@@ -1,0 +1,12 @@
+# Core (always required)
+numpy>=1.23
+pandas>=1.5
+
+# Live market data (optional — synthetic fallback works without it)
+yfinance>=0.2
+
+# AI features (optional — required for ai-strategy and --explain)
+anthropic>=0.40
+
+# Plotting (optional)
+matplotlib>=3.6
